@@ -7,10 +7,10 @@ This skill provides a simple interface to the Memos API (https://usememos.com/do
 ## How it works
 
 - The skill is implemented in Python and uses the `requests` library.
-- It expects two environment variables:
-  - `MEMOS_URL` – Base URL of the Memos instance (default: `https://demo.usememos.com`).
-  - `MEMOS_TOKEN` – Personal access token for authentication.
-- If these are not set the skill will abort with a clear error.
+- It requires two environment variables:
+  - `MEMOS_URL` – **REQUIRED**. Base URL of your Memos instance (e.g., `https://demo.usememos.com`).
+  - `MEMOS_TOKEN` – **REQUIRED**. Personal access token for authentication.
+- If either `MEMOS_URL` or `MEMOS_TOKEN` is not set, the skill will abort with a clear error.
 
 ## Commands
 
